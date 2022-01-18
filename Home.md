@@ -1,0 +1,1 @@
+Bem vindo ao repositório com comandos úteis que foram aprendidos ao longo da jornada de programado
